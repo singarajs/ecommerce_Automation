@@ -1,0 +1,43 @@
+13:04:04.303 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:04:04.379 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:04:04.383 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:04:04.386 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:04:04.408 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:04:04.475 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:04:04.477 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:04:04.480 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:04:04.518 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:04:04.553 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:04:04.554 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:04:04.557 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:04:04.587 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:04:04.772 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+13:04:04.786 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+13:04:04.789 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+13:04:04.817 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:06:37.020 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\grouping.xml"
+13:06:38.159 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@46dffdc3] -996834455
+13:06:38.160 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+13:06:38.172 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+13:06:38.172 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+13:06:38.173 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+13:06:38.201 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\grouping.xml
+
+13:06:40.176 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@46dffdc3] -996834455
+13:06:40.177 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+13:06:40.179 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+13:06:40.180 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+13:06:40.180 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+13:07:05.625 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\grouping.xml"
+13:07:07.033 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@46dffdc3] -996834455
+13:07:07.035 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+13:07:07.046 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+13:07:07.047 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+13:07:07.047 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+13:07:07.075 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\grouping.xml
+
+13:07:09.104 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@46dffdc3] -996834455
+13:07:09.105 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+13:07:09.105 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING

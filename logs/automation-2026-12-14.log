@@ -1,0 +1,49 @@
+17:13:59.668 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS001_AccountRegistraionTest.verify_account_registraion()[pri:0, instance:testCases.TS001_AccountRegistraionTest@176b3f44] 753982924
+17:13:59.712 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:13:59.713 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:13:59.713 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:13:59.714 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:13:59.747 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS001_AccountRegistraionTest.verify_account_registraion()[pri:0, instance:testCases.TS001_AccountRegistraionTest@12ed9db6] 678640702
+17:13:59.748 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:13:59.749 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:13:59.749 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:13:59.749 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.048 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\crossbrowser.xml"
+17:15:09.854 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setUp(java.lang.String,java.lang.String)[pri:0, instance:null] -1422202400
+17:15:09.855 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.865 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.865 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.866 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.873 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+17:15:09.874 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.874 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.875 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.875 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.898 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS001_AccountRegistraionTest.verify_account_registraion()[pri:0, instance:testCases.TS001_AccountRegistraionTest@176b3f44] 753982924
+17:15:09.898 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.899 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.899 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.899 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.975 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setUp(java.lang.String,java.lang.String)[pri:0, instance:null] -1422202400
+17:15:09.976 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.976 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.976 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.976 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.979 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+17:15:09.980 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.980 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.981 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.981 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:09.993 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS001_AccountRegistraionTest.verify_account_registraion()[pri:0, instance:testCases.TS001_AccountRegistraionTest@12ed9db6] 678640702
+17:15:09.994 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+17:15:09.995 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+17:15:09.996 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+17:15:09.996 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+17:15:10.007 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\crossbrowser.xml
+
+17:15:30.691 [TestNG-tests-2] INFO  testCases.TS001_AccountRegistraionTest - ***** Starting T001_AccountRegistraionTest*******
+17:15:31.485 [TestNG-tests-1] INFO  testCases.TS001_AccountRegistraionTest - ***** Starting T001_AccountRegistraionTest*******
+17:15:31.825 [TestNG-tests-2] INFO  testCases.TS001_AccountRegistraionTest - ***** Clicked on my account**********
+17:15:32.056 [TestNG-tests-1] INFO  testCases.TS001_AccountRegistraionTest - ***** Clicked on my account**********
+17:16:20.651 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS001_AccountRegistraionTest.verify_account_registraion()[pri:0, instance:testCases.TS001_AccountRegistraionTest@176b3f44] 753982924

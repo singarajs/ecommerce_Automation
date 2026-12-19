@@ -1,0 +1,54 @@
+14:21:55.195 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+14:21:55.210 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+14:21:55.230 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@4b14918a] -926279888
+14:21:55.231 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+14:21:55.232 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+14:21:55.232 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+14:21:55.233 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+14:21:55.261 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\testng.xml
+
+14:22:07.117 [main] INFO  testCases.TS002_Valid_Login - *********Login with valid Credentials*********
+14:22:12.824 [main] INFO  testCases.TS002_Valid_Login - *********Successfull valid Credentials validation*********
+14:22:13.903 [main] INFO  testCases.TS002_Valid_Login - *********Completed with valid Credentials*********
+14:27:23.868 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\testng.xml"
+14:27:24.639 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setUp(java.lang.String,java.lang.String)[pri:0, instance:null] -1422202400
+14:27:24.640 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+14:27:24.651 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+14:27:24.652 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+14:27:24.652 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+14:27:24.656 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+14:27:24.657 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+14:27:24.657 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+14:27:24.658 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+14:27:24.658 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+14:27:24.686 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_Valid_Login.verifyValidLogin()[pri:0, instance:testCases.TS002_Valid_Login@77d67cf3] -175373671
+14:27:24.686 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+14:27:24.687 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+14:27:24.687 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+14:27:24.687 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+14:27:24.717 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\testng.xml
+
+14:27:35.421 [main] INFO  testCases.TS002_Valid_Login - *********Login with valid Credentials*********
+14:27:39.678 [main] INFO  testCases.TS002_Valid_Login - *********Successfull valid Credentials validation*********
+14:27:40.749 [main] INFO  testCases.TS002_Valid_Login - *********Completed with valid Credentials*********
+16:52:59.521 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\testng.xml"
+16:53:00.489 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.setUp(java.lang.String,java.lang.String)[pri:0, instance:null] -1422202400
+16:53:00.492 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+16:53:00.508 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+16:53:00.509 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+16:53:00.509 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+16:53:00.515 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE BaseClass.tearDown()[pri:0, instance:null] 829687191
+16:53:00.517 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+16:53:00.517 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+16:53:00.518 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+16:53:00.519 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+16:53:00.546 [main] TRACE org.testng.internal.Graph - [Graph] ADDING NODE TS002_TestDemo.verifyLogin()[pri:0, instance:testCases.TS002_TestDemo@77d67cf3] 1641144774
+16:53:00.547 [main] TRACE org.testng.internal.Graph - [Graph] ================ SORTING
+16:53:00.547 [main] TRACE org.testng.internal.Graph - [Graph] =============== DONE SORTING
+16:53:00.547 [main] TRACE org.testng.internal.Graph - [Graph] ====== SORTED NODES
+16:53:00.548 [main] TRACE org.testng.internal.Graph - [Graph] ====== END SORTED NODES
+16:53:00.578 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Pc\eclipse-workspaceTestM\Ecommerce\testng.xml
+
